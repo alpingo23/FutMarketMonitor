@@ -1,0 +1,20 @@
+{
+  "batch_size": 5,
+  "max_workers": 4,
+  "cache_ttl": 60,
+  "cycle_delay": 60,
+  "delays": [
+    0.3,
+    0.9
+  ],
+  "blacklist_threshold": 1000000,
+  "refresh_interval": 5,
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "links_file": "hero_market_links.txt",
+  "alerts_enabled": true,
+  "alert_cooldown": 600,
+  "database_path": "fut_market.db",
+  "log_level": "INFO",
+  "window_geometry": null,
+  "table_columns": null
+}
